@@ -1382,6 +1382,10 @@ Audits site speed, crawling, indexing and structured data, then fixes the techni
 
 Turns traffic and ranking data into clear insights, and optimises clients’ content to be found and cited in AI search tools like ChatGPT and Google AI Overviews.
 
+### Muhammad Kashif Shehzad
+
+Builds and cleans up business citations and directory listings so client details match everywhere, and strengthens the signals that help AI search tools find, trust and cite our clients.
+
 ### Neeraj Sharma
 
 Leads content, planning and editing the website copy, service pages and blog posts that help clients rank and win enquiries.
